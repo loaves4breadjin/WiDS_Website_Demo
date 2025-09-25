@@ -1,0 +1,21 @@
+---
+title: "WiDS Demo Website"
+output_dir: "."
+
+navbar:
+  title: "My Website 2"
+output:
+  html_document:
+    theme: flatly
+---
+ 
+I'm Evelyn Rojas. I like WiDS a lot!
+I'm a junior business analytics major.
+I like to work with data and Keroppi is my favorite <3
+'''(r)
+x = 5*2
+x
+'''
+[Github Link](https://github.com/loaves4breadjin/loonaverse)
+
+![](https://cdn.shopify.com/s/files/1/1083/2612/files/kpp6_480x480.jpg)
